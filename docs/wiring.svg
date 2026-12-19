@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 470" width="780" height="470" font-family="Helvetica, Arial, sans-serif">
+  <rect width="780" height="470" fill="#ffffff"/>
+
+  <text x="390" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">ESP32 → Waveshare 2.42" OLED (SPI)</text>
+
+  <!-- ESP32 board -->
+  <rect x="40" y="64" width="230" height="350" rx="12" fill="#1f2a44"/>
+  <text x="155" y="96" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">ESP32 Dev Module</text>
+
+  <!-- OLED module -->
+  <rect x="510" y="64" width="230" height="350" rx="12" fill="#1b4f9c"/>
+  <text x="625" y="96" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">2.42" OLED</text>
+  <rect x="590" y="140" width="135" height="90" rx="4" fill="#0b0b0b"/>
+  <text x="657" y="191" text-anchor="middle" font-size="13" fill="#7fd4ff">=^.^=</text>
+
+  <!-- wires: y = 130 + i*40 -->
+  <g stroke-width="6" stroke-linecap="round">
+    <line x1="270" y1="130" x2="510" y2="130" stroke="#b0b0b0"/>
+    <line x1="270" y1="170" x2="510" y2="170" stroke="#2e9e44"/>
+    <line x1="270" y1="210" x2="510" y2="210" stroke="#f28c00"/>
+    <line x1="270" y1="250" x2="510" y2="250" stroke="#e6c200"/>
+    <line x1="270" y1="290" x2="510" y2="290" stroke="#1f6fe0"/>
+    <line x1="270" y1="330" x2="510" y2="330" stroke="#222222"/>
+    <line x1="270" y1="370" x2="510" y2="370" stroke="#e0262b"/>
+  </g>
+
+  <!-- ESP32 pin dots + labels -->
+  <g fill="#ffd36b">
+    <circle cx="262" cy="130" r="6"/><circle cx="262" cy="170" r="6"/><circle cx="262" cy="210" r="6"/>
+    <circle cx="262" cy="250" r="6"/><circle cx="262" cy="290" r="6"/><circle cx="262" cy="330" r="6"/>
+    <circle cx="262" cy="370" r="6"/>
+  </g>
+  <g font-size="16" font-weight="bold" fill="#ffffff" text-anchor="end">
+    <text x="248" y="135">GPIO 26</text>
+    <text x="248" y="175">GPIO 27</text>
+    <text x="248" y="215">GPIO 5</text>
+    <text x="248" y="255">GPIO 18</text>
+    <text x="248" y="295">GPIO 23</text>
+    <text x="248" y="335">GND</text>
+    <text x="248" y="375">3V3</text>
+  </g>
+
+  <!-- OLED pin dots + labels -->
+  <g fill="#ffd36b">
+    <circle cx="518" cy="130" r="6"/><circle cx="518" cy="170" r="6"/><circle cx="518" cy="210" r="6"/>
+    <circle cx="518" cy="250" r="6"/><circle cx="518" cy="290" r="6"/><circle cx="518" cy="330" r="6"/>
+    <circle cx="518" cy="370" r="6"/>
+  </g>
+  <g font-size="16" font-weight="bold" fill="#ffffff">
+    <text x="532" y="135">RST</text>
+    <text x="532" y="175">DC</text>
+    <text x="532" y="215">CS</text>
+    <text x="532" y="255">CLK</text>
+    <text x="532" y="295">DIN</text>
+    <text x="532" y="335">GND</text>
+    <text x="532" y="375">VCC</text>
+  </g>
+
+  <!-- wire colour names -->
+  <g font-size="12" fill="#444" text-anchor="middle">
+    <text x="390" y="122">white</text>
+    <text x="390" y="162">green</text>
+    <text x="390" y="202">orange</text>
+    <text x="390" y="242">yellow</text>
+    <text x="390" y="282">blue</text>
+    <text x="390" y="322">black</text>
+    <text x="390" y="362">red</text>
+  </g>
+
+  <text x="390" y="448" text-anchor="middle" font-size="13" fill="#555">Colours = the usual Waveshare cable. Pins are drawn in order, not where they sit on the real board.</text>
+</svg>
